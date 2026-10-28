@@ -22,47 +22,60 @@ jobs:
       matrix:
         config:
         - {
-            desc: ubuntu@22.04-gfortran@11-mpiuni-netcdf-O,
-            osys: ubuntu-22.04,
+            desc: ubuntu@26.04-gfortran@13-mpiuni-netcdf-O,
+            osys: ubuntu-26.04,
             cors: 4,
             ropt: '',
             exhs: ON,
             cmpr: gfortran,
-            cvrs: 11,
+            cvrs: 13,
             bopt: 'O',
             comm: mpiuni,
             tlib: ON,
             ncdf: nc-config
           }
         - {
-            desc: ubuntu@22.04-gfortran@12-mpich-netcdf-O,
-            osys: ubuntu-22.04,
+            desc: ubuntu@26.04-gfortran@15-mpich-netcdf-O,
+            osys: ubuntu-26.04,
             cors: 4,
             ropt: '',
             exhs: OFF,
             cmpr: gfortran,
-            cvrs: 12,
+            cvrs: 15,
             bopt: 'O',
             comm: mpich,
             tlib: ON,
             ncdf: nc-config
           }
         - {
-            desc: macos@15-gfortran@13-mpiuni-netcdf-O,
-            osys: macos-15,
+            desc: ubuntu_arm@26.04-gfortran@14-mpich-netcdf-O,
+            osys: ubuntu-26.04-arm,
+            cors: 4,
+            ropt: '',
+            exhs: OFF,
+            cmpr: gfortran,
+            cvrs: 14,
+            bopt: 'O',
+            comm: mpich,
+            tlib: ON,
+            ncdf: nc-config
+          }
+        - {
+            desc: macos@26-gfortran@15-mpiuni-netcdf-O,
+            osys: macos-26,
             cors: 3,
             ropt: '',
             exhs: OFF,
             cmpr: gfortran,
-            cvrs: 13,
+            cvrs: 15,
             bopt: 'O',
             comm: mpiuni,
             tlib: OFF,
             ncdf: nc-config
           }
         - {
-            desc: macos@15-clang-gfortran@14-openmpi-netcdf-g,
-            osys: macos-15,
+            desc: macos@26-clang-gfortran@14-openmpi-netcdf-g,
+            osys: macos-26,
             cors: 3,
             ropt: '--oversubscribe',
             exhs: ON,
